@@ -97,7 +97,8 @@ export const skills = [
             title: "Portfolio",
             description:
                 "A personal portfolio website showcasing my frontend and backend skills with a clean, responsive design. It features sections for technical skills, project details with links, and contact information for professional connections.",
-           
+             img: "/portfolio.png",
+            images: ["/portfolio.png"],
             tags: ["HTML", "CSS", "JavaScript", "React"],
         },
         {
